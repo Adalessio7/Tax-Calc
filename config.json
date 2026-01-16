@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "district_name": "Your District Name",
+    "scenario_label": "Draft assumptions (edit config.json)",
+    "last_updated_iso": "2026-01-15",
+    "disclaimer_text": "This is an estimate for informational purposes only. Actual impacts may differ based on final project costs, MSBA participation, interest rates, debt structure, allocation method, exemptions, and annual tax rate setting."
+  },
+  "scenarios": {
+    "current": {
+      "label": "Current scenario year",
+      "towns": {
+        "TOWN_A": {
+          "display_name": "Town A",
+          "rate_per_1000": null
+        },
+        "TOWN_B": {
+          "display_name": "Town B",
+          "rate_per_1000": null
+        },
+        "TOWN_C": {
+          "display_name": "Town C",
+          "rate_per_1000": null
+        },
+        "TOWN_D": {
+          "display_name": "Town D",
+          "rate_per_1000": null
+        },
+        "TOWN_E": {
+          "display_name": "Town E",
+          "rate_per_1000": null
+        },
+        "TOWN_F": {
+          "display_name": "Town F",
+          "rate_per_1000": null
+        },
+        "TOWN_G": {
+          "display_name": "Town G",
+          "rate_per_1000": null
+        },
+        "TOWN_H": {
+          "display_name": "Town H",
+          "rate_per_1000": null
+        },
+        "TOWN_I": {
+          "display_name": "Town I",
+          "rate_per_1000": null
+        }
+      }
+    },
+    "peak_year_example": {
+      "label": "Example: peak year (placeholder)",
+      "towns": {
+        "TOWN_A": {
+          "display_name": "Town A",
+          "rate_per_1000": null
+        },
+        "TOWN_B": {
+          "display_name": "Town B",
+          "rate_per_1000": null
+        },
+        "TOWN_C": {
+          "display_name": "Town C",
+          "rate_per_1000": null
+        },
+        "TOWN_D": {
+          "display_name": "Town D",
+          "rate_per_1000": null
+        },
+        "TOWN_E": {
+          "display_name": "Town E",
+          "rate_per_1000": null
+        },
+        "TOWN_F": {
+          "display_name": "Town F",
+          "rate_per_1000": null
+        },
+        "TOWN_G": {
+          "display_name": "Town G",
+          "rate_per_1000": null
+        },
+        "TOWN_H": {
+          "display_name": "Town H",
+          "rate_per_1000": null
+        },
+        "TOWN_I": {
+          "display_name": "Town I",
+          "rate_per_1000": null
+        }
+      }
+    }
+  }
+}
